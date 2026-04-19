@@ -1,0 +1,21 @@
+{
+  "name": "Flowbill - Offline Invoice Manager",
+  "short_name": "Flowbill",
+  "start_url": "./flowbill-v2 (1).html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
